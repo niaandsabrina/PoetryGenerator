@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Poetry Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Poetry Generator 🌸</h1>
+    <p class="subtitle">Generative AI • NLP-inspired Poetry System</p>
+
+    <div class="card">
+
+        <label>Select Theme</label>
+
+        <select id="theme">
+            <option value="love">Love</option>
+            <option value="friendship">Friendship</option>
+            <option value="nature">Nature</option>
+            <option value="sadness">Sadness</option>
+            <option value="hope">Hope</option>
+            <option value="time">Time</option>
+        </select>
+
+        <button onclick="generatePoem()">Generate Poem</button>
+
+        <div id="output"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
